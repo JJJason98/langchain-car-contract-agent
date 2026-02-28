@@ -27,7 +27,7 @@ langchain-car-contract-agent/
 ├── README.md                    # 项目说明
 ├── requirements.txt             # Python 依赖
 ├── car_contract_agent.py        # 主程序（问答助手）
-├── build_vectorstore.py         # 向量库构建脚本
+├── build_vector_store.py         # 向量库构建脚本
 ├── docs/                        # 合同文档目录（需自行创建）
 │   ├── standard/                # 标准合同文件（.docx/.xlsx）
 │   └── deviation/               # 偏离合同文件（.docx/.xlsx）
@@ -70,13 +70,13 @@ docs/
 ### 5. 构建向量库
 
 首次运行（会自动创建向量库）：
-python build_vectorstore.py
+python build_vector_store.py
 
 如果需要强制重建：
-python build_vectorstore.py --force
+python build_vector_store.py --force
 
 构建后测试检索效果：
-python build_vectorstore.py --test
+python build_vector_store.py --test
 
 ### 6. 启动问答助手
 
@@ -119,7 +119,7 @@ sentence-transformers>=2.2.0
 
 - **密钥安全**：`.env` 文件已加入 `.gitignore`，永远不会被提交到 GitHub
 - **合同文档**：`docs/` 目录中的合同文件需要自行管理，不包含在仓库中
-- **首次运行**：需要先运行 `build_vectorstore.py` 构建向量库，再启动问答助手
+- **首次运行**：需要先运行 `build_vector_store.py` 构建向量库，再启动问答助手
 - **内存占用**：首次构建向量库可能需要一定时间，取决于文档数量
 
 ## 🤝 协作开发
